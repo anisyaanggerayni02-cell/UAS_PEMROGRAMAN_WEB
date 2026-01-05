@@ -1,0 +1,1329 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{overflow:hidden}
+
+/* NAVBAR */
+.top-nav{
+  position:fixed;top:0;width:100%;height:60px;
+  display:flex;justify-content:center;gap:30px;
+  background:#131936;z-index:100
+}
+.top-nav button{
+  background:none;border:none;color:white;cursor:pointer
+}
+.top-nav button.active{opacity:0.6}
+
+/* SLIDE VERTICAL */
+#pages{
+  display:flex;
+  flex-direction:column;
+  width:100vw;
+  height:600vh;
+  transition:.7s
+}
+.page{
+  width:100vw;
+  height:100vh;
+  padding-top:80px;
+  display:flex
+}
+
+/* WARNA */
+.page:nth-child(1){background:#D9D5D3}
+.page:nth-child(2){background:#D9D5D3}
+.page:nth-child(3){background:#D9D5D3}
+.page:nth-child(4){background:#D9D5D3}
+.page:nth-child(5){background:#D9D5D3}
+.page:nth-child(6){background:#D9D5D3}
+
+/* SIDEBAR */
+.side-nav{
+  width:220px;
+  background:rgba(0,0,0,.4);
+  display:flex;
+  flex-direction:column
+}
+.side-nav button{
+  padding:15px;
+  background:none;
+  border:none;
+  color:white;
+  cursor:pointer
+}
+.side-nav button.active{
+  background:rgba(255,255,255,.2)
+}
+
+/* CONTENT */
+.content{
+  flex:1;
+  padding:30px;
+  overflow-y:auto
+}
+
+/* CARD */
+.card,.card-vertical{
+  background:white;
+  color:black;
+  padding:20px;
+  border-radius:16px;
+  margin:10px
+}
+
+/* ===================== */
+/* DOKUMEN (khusus pdf) */
+/* ===================== */
+
+/* Card dokumen menyesuaikan teks */
+#dokumen .card{
+  width: fit-content;      /* ⬅ lebar ngikut teks */
+  max-width: 90%;
+  padding:14px 20px;
+  cursor: pointer;
+  color:#0b5cff;
+}
+
+#gambar img{
+  max-width: 260px;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+#video video{
+  max-width: 260px;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.sidebar {
+  display: none;
+}
+
+.sidebar {
+  display: none;
+}
+
+/* sembunyikan scrollbar */
+::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.main-content {
+  width: 100%;
+  margin-left:0;
+}
+
+/* ===== INFORMASI MODERN ===== */
+
+.center{
+  text-align:center;
+}
+
+/* STATISTIK */
+.stat-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:20px;
+  margin-bottom:50px;
+}
+.stat-card{
+  background:white;
+  color:black;
+  padding:25px;
+  border-radius:18px;
+  text-align:center;
+}
+.stat-card h3{
+  font-size:28px;
+  color: #000;
+}
+
+/* PRICING */
+.pricing-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:25px;
+  margin-bottom:60px;
+}
+.price-card{
+  background:white;
+  color:black;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+}
+.price-card h2{
+  margin:15px 0;
+}
+.price-card ul{
+  list-style:none;
+  margin:20px 0;
+}
+.price-card li{
+  margin-bottom:10px;
+  color:green;
+}
+.price-card button{
+  background:#0b5cff;
+  color:white;
+  border:none;
+  padding:10px 18px;
+  border-radius:12px;
+  cursor:pointer;
+}
+
+/* CARD TENGAH EMAS */
+.price-card.highlight{
+  border:3px solid gold;
+  transform:scale(1.05);
+}
+
+/* ===== INFORMASI STYLE FOTO ===== */
+
+.info-page{
+  padding:40px;
+}
+
+.info-title{
+  margin:30px 0 15px;
+  font-size:22px;
+  color:#000;
+}
+
+/* STATISTIK */
+.stat-row{
+  display:flex;
+  gap:20px;
+  margin-bottom:50px;
+}
+.stat-box{
+  flex:1;
+  background:#fff;
+  color:#333;
+  padding:25px;
+  border-radius:18px;
+  text-align:center;
+}
+.stat-box h3{
+  font-size:28px;
+  color:#0b5cff;
+}
+
+/* LAYANAN */
+.service-row{
+  display:flex;
+  gap:25px;
+  margin-bottom:60px;
+}
+.service-card{
+  flex:1;
+  background:#f5f5f7;
+  color:#333;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  border:2px solid #ddd;
+}
+.service-card ul{
+  list-style:none;
+  margin:20px 0;
+}
+.service-card li{
+  color:green;
+  margin-bottom:10px;
+}
+.service-card button{
+  background:#5a4fdc;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:12px;
+  cursor:pointer;
+}
+
+/* CARD TENGAH ORANYE */
+.service-card.active{
+  border:3px solid orange;
+  background:#fff7eb;
+  transform:scale(1.05);
+}
+
+/* =============================== */
+/* INFO SPLIT (KANAN – KIRI) */
+/* =============================== */
+
+.info-split{
+  display:flex;
+  gap:30px;
+  margin-top:40px;
+}
+
+/* =============================== */
+/* WADAH BESAR (DIHILANGKAN) */
+/* =============================== */
+
+.timeline-box,
+.faq-box{
+  flex:1;
+  background:transparent;
+  padding:0;
+  border-radius:0;
+}
+
+/* =============================== */
+/* TIMELINE – KOTAK KECIL */
+/* =============================== */
+
+.timeline-item{
+  background:#fff; 
+  padding:14px 18px;
+  border-radius:14px;
+  margin-bottom:12px;
+  color: #000000;
+}
+
+.timeline-item span{
+  display:block;
+  font-weight:600;
+  color:#5b4bdb;
+  margin-bottom:4px;
+}
+
+/* =============================== */
+/* FAQ – KOTAK KECIL */
+/* =============================== */
+
+.faq-item{
+  background:#0b5cff;
+  color:#000000;
+  padding:15px;
+  border-radius:14px;
+  margin-bottom:12px;
+}
+
+.faq-item strong{
+  display:block;
+  margin-bottom:6px;
+}
+
+/* =============================== */
+/* SCROLL TANPA SCROLLBAR KELIHATAN */
+/* =============================== */
+
+.info-container{
+  width:100%;
+  max-width:1200px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  padding:20px 30px;
+
+  /* sembunyikan scrollbar */
+  scrollbar-width: none;        /* Firefox */
+  -ms-overflow-style: none;     /* IE & Edge */
+}
+.info-container::-webkit-scrollbar{
+  display:none;                 /* Chrome, Safari */
+}
+
+/* posisi halaman informasi */
+.info-page{
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+}
+
+.content {
+  width: 90%;
+  max-width: 1200px; /* biar ga kepanjangan */
+  margin: 0 auto;
+}
+
+/* ===== KARYA & PROJECT ===== */
+
+.karya-project {
+  padding: 40px 20px;
+  background: #D9D5D3;
+}
+
+.karya-title {
+  font-size: 26px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+.project-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.project-card h3 {
+  font-size: 15px;
+  margin: 5px 0;
+}
+
+.project-card p {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.project-card button {
+  background: #1abc9c;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.project-card button:hover {
+  background: #16a085;
+}
+
+#karya{
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  #karya .karya-scroll{
+    height: 100%;
+    overflow-y: auto;
+  
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  
+  #karya .karya-scroll::-webkit-scrollbar{
+    display: none;
+  }
+
+/* ===== SLIDE PROFIL ===== */
+.profil-slide {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* ===== CARD AUTO NGIKUT TEKS ===== */
+.card {
+  background: #fff;
+  padding: 15px 18px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  width: fit-content;
+  max-width: 100%;
+}
+
+/* ===== FOTO ===== */
+.profil-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #4fd1c5;
+  display: block;
+  margin: 0 auto 12px;
+}
+
+/* ===== NAMA ===== */
+.profil-nama {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.profil-sub {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+}
+
+/* ===== KEAHLIAN ===== */
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.skill-grid span {
+  background: #338f7c;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  text-align: center;
+  width: fit-content;
+}
+
+/* ===== PENDIDIKAN ===== */
+.pendidikan {
+  margin-top: 16px;
+}
+
+.edu-item {
+  width: fit-content;
+}
+
+.edu-item span {
+  font-size: 13px;
+  color: #777;
+}
+
+/* ===== BAWAH ===== */
+.profil-bottom {
+  grid-column: span 2;
+  display: flex;
+  justify-content: center;
+}
+
+.job {
+  margin-bottom: 12px;
+  width: fit-content;
+}
+
+.job span {
+  font-size: 12px;
+  color: #888;
+}
+
+/* ===== KONTAK & PENGALAMAN ===== */
+.profile-grid {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.profile-grid .card {
+  width: fit-content;
+  max-width: 320px;
+}
+
+/* ===== KONTAK ===== */
+.profil-contact button {
+  margin-top: 10px;
+  width: fit-content;
+  padding: 10px 20px;
+  border: none;
+  background: #4fd1c5;
+  color: #850b0b;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.profil-contact button:hover {
+  background: #38b2ac;
+}
+
+/* ===== PAGE ===== */
+.page {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* SLIDE UMUM */
+.page{
+  width:100%;
+  min-height:100vh;
+}
+
+/* FIX SCROLL TERPOTONG – KHUSUS PROFILE PAGE */
+.profile-page {
+  display: flex;
+  justify-content: center; /* tengah horizontal */
+  align-items: flex-start; /* mulai dari atas */
+  padding-top: 40px;       /* jarak aman dari atas */
+  padding-bottom: 40px;
+  box-sizing: auto;
+}
+
+.profile-page .profile-scroll {
+  width: 100%;
+  max-width: 900px;
+}
+
+.profile-page .profile-split {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* ========================= */
+/* HOME CARD IMAGE (FINAL) */
+/* ========================= */
+
+.home-page{
+  width:100%;
+  padding:40px 20px;          /* jarak dari navbar & bawah */
+  padding-top: 70px;
+  display:flex;
+  justify-content:center;
+  background:#D9D5D3;         
+}
+
+/* CARD PUTIH */
+.home-card{
+  width:100%;
+  max-width:1300px;
+  background:#fff;
+  border-radius:22px;
+  padding:18px;               /* JARAK PUTIH DI SEKITAR FOTO */
+  box-shadow:0 20px 50px rgba(0,0,0,.15);
+}
+
+/* FOTO */
+.home-img{
+  width:100%;
+  height:auto;            
+  display:block;
+  border-radius:16px;         /* biar sudut foto halus */
+}
+
+/* === PROFIL FIX === */
+
+#profil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+/* Bagian atas profil: kiri foto - kanan keahlian */
+.profil-top {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 25px;
+  width: 90%;
+  max-width: 1000px;
+}
+
+/* FOTO & BIODATA */
+.profil-left {
+  width: 300px;
+  background: white;
+  color: #000;
+  padding: 20px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.profil-img {
+  width: 100%;
+  border-radius: 16px;
+  margin-bottom: 10px;
+}
+
+/* KEAHLIAN */
+.profil-right {
+  flex: 1;
+  background: white;
+  color: #000;
+  padding: 20px;
+  border-radius: 18px;
+}
+
+/* GRID SKILL */
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(1fr, 1fr);
+  gap: 40px;
+}
+
+.skill-grid span {
+  background: #dfe4f7;
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* PENDIDIKAN */
+.pendidikan {
+  background: #f6f6ff;
+  padding: 14px;
+  border-radius: 14px;
+  margin-top: 15px;
+}
+
+.contact-wrapper {
+  text-align: center;
+  background: #eaf2fb;
+  padding: 50px 20px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #222;
+}
+
+.subtitle {
+  max-width: 600px;
+  margin: 0 auto 35px;
+  color: #555;
+}
+
+/* SLIDER SCROLL MANUAL */
+.manual-slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+}
+
+.manual-slider::-webkit-scrollbar {
+  display: none; /* HIDE scrollbar */
+}
+
+/* HEADER */
+.header{
+  display:flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap:10px;
+  margin-bottom:30px;
+}
+
+.photo{
+  width:90px;
+  height:90px;
+  border-radius:50%;
+  border:4px solid #fff;
+}
+
+h2{
+  margin:18px 0 12px;
+  font-size:18px;
+}
+
+/* CARD column */
+.card-column{
+  display:flex;
+  flex-direction: column; /* bikin kebawah */
+  gap:14px;
+}
+
+/* MINI CARD */
+.mini-card{
+  background:#fff;
+  padding:12px 16px; 
+  border-radius:12px;
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+  box-shadow:0 6px 14px rgba(0,0,0,.06);
+  width:fit-content;
+
+  margin-bottom: 18px; 
+}
+
+.icon{
+  font-size:18px;
+}
+
+.mini-card b{
+  font-size:14px;
+}
+
+.mini-card p{
+  font-size:13px;
+  color:#555;
+}
+
+.mini-card small{
+  font-size:12px;
+  color:#777;
+}
+
+.profile-page{
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.profile-page::-webkit-scrollbar{
+  display: none;
+}
+
+
+.left,
+.right{
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Scroll tetap jalan tapi scrollbar tidak kelihatan */
+html, body{
+  overflow:hidden;          /* kunci scroll global */
+  scrollbar-width: none;       /* Firefox */
+  -ms-overflow-style: none;    /* Edge lama */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar{
+  display: none;               /* Chrome, Safari, Opera */
+}
+
+  .page .content::-webkit-scrollbar{
+    display: none;
+  }
+
+/* ===== FIX PROFIL BELAH 2 (PAKSA) ===== */
+
+.profile-page .profile-split{
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 40px;
+  }
+  
+  .profile-page .profile-left{
+    grid-column: 1;
+  }
+  
+  .profile-page .profile-right{
+    grid-column: 2;
+  }
+
+body{
+  background:radial-gradient(circle at top,#eef5ff,#dfeaf6);
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:50px 20px;
+}
+
+/* HEADER */
+header h1{
+  font-size:34px;
+}
+header p{
+  margin-top:10px;
+  max-width:600px;
+  color:#555;
+}
+
+/* GRID */
+.grid{
+  margin-bottom:30px; /* 🔥 JARAK ANTAR SECTION */
+}
+
+.grid.first{
+  display:grid;
+  grid-template-columns:0.9fr 1.5fr;
+  gap:30px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  border-radius:18px;
+  padding:25px;
+  box-shadow:0 20px 40px rgba(0,0,0,.08);
+  transition:.35s ease;
+}
+
+/* MATIIN GERAK */
+.card:hover{
+  transform:none;
+  box-shadow:0 30px 60px rgba(0,0,0,.15);
+}
+
+.card h3{
+  margin-bottom:15px;
+  font-size:18px;
+  letter-spacing:.5px;
+}
+
+/* INFO KONTAK */
+.info{
+  list-style:none;
+}
+
+.info-anim{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:4px;
+  font-size:14px;
+  cursor:pointer;
+}
+
+.info-anim span:last-child{
+  font-weight:500;
+  line-height:1.4;
+  color:#444;
+}
+
+/* ICON */
+.icon{
+  width:32px;
+  height:32px;
+  font-size:14px;
+  animation:none;
+}
+
+.info-anim:hover .icon{
+  transform:scale(1.15) rotate(8deg);
+  transition:.3s;
+}
+
+/* SOSIAL */
+.sub{
+  margin:15px 0 10px;
+  font-size:14px;
+  color:#666;
+}
+
+.social a{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  margin-right:10px;
+  cursor:pointer;
+  text-decoration:none;
+  transition:.3s;
+}
+
+.social a:hover{
+  transform:rotate(8deg) scale(1.2);
+  opacity:.9;
+}
+
+.ig{background:#e1306c}
+.in{background:#0077b5}
+.tw{background:#1da1f2}
+.fb{background:#1877f2}
+.yt{background:#ff0000}
+
+/* FORM */
+form input,
+form textarea{
+  width:100%;
+  padding:10px;
+  margin-bottom:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+textarea{
+  height:90px;
+}
+
+button{
+  background:#3b6cff;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* MAP */
+.map{
+  padding:0;
+  overflow:hidden;
+  margin-bottom:30px; /* 🔥 MAP KE FAQ GA NEMPEL */
+}
+
+iframe{
+  width:100%;
+  height:280px;
+  border:none;
+}
+
+/* FAQ */
+.faq-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#f6f8fb;
+  padding:15px;
+  border-radius:12px;
+  margin-top:12px;
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+}
+
+/* GRID FULL WIDTH */
+.grid.single{
+  grid-template-columns:1fr;
+}
+
+/* ===== KONTAK FIX SCROLL ===== */
+.contact-page{
+  overflow: hidden; /* kunci scroll slide */
+}
+
+.contact-scroll{
+  height: calc(100vh - 80px); /* sisa setelah navbar */
+  overflow-y: auto;
+  padding: 40px 20px;
+
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.contact-scroll::-webkit-scrollbar{
+  display: none;
+}
+
+/* =============================== */
+/* ===== KONTAK POSISI TENGAH ==== */
+/* =============================== */
+
+.contact-page {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.contact-scroll {
+  width: 100%;
+  max-width: 1100px; /* Lebar SERAGAM utk semua card */
+  margin: 0 auto;
+}
+
+/* === SEMUA CARD DI DALAM HALAMAN KONTAK === */
+.contact-page .card {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto 40px; /* Jarak seragam antar card */
+}
+
+/* === GRID ATAS (Informasi kontak & Kirim pesan) === */
+.contact-page .grid.first {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Bagi rata kiri kanan */
+  width: 100%;
+  gap: 40px; /* Jarak antar kolom */
+  margin-bottom: 0px;
+}
+
+/* Hilangkan batasan lama yang bikin miring */
+.contact-page .grid.first .card {
+  max-width: 100%; 
+  margin: 0;
+}
+
+/* === GRID BAWAH (Map, FAQ) — satu per satu tapi tetap center === */
+.contact-page .grid.single {
+  display: grid;
+  justify-items: center;
+  width: 100%;
+}
+.contact-page .grid.single .card {
+  max-width: 1100px;
+  margin:40px auto;
+}
+
+/* GRID ATAS (Informasi kontak & Kirim pesan) */
+.contact-page .grid.first {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  width: 100%;
+  gap: 40px;
+  margin-bottom: 40px; /* jadi sumber jarak ke MAP */
+  align-items: stretch;
+}
+
+.contact-page .grid.first .card {
+  margin: 0; /* card di dalam grid tidak boleh nambah jarak */
+}
+
+/* GRID BAWAH (MAP + FAQ) */
+.contact-page .grid.single .card {
+  margin: 0 auto 40px; /* seragam, tidak dobel */
+}
+
+/* SOSIAL MEDIA ICON */
+.social-icons {
+  display: flex;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.social-icons a {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 22px;
+  color: #fff;
+}
+
+/* Warna brand resmi */
+.social-icons .instagram {
+  background: linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);
+}
+.social-icons .linkedin {
+  background: #0077b5;
+}
+.social-icons .github {
+  background: #24292e;
+}
+
+.social-icons .github i {
+  color:#fff
+}
+
+.social-icons .facebook {
+  background: #1877f2;
+}
+.social-icons .twitter {
+  background: #1da1f2;
+}
+
+/* STRUKTUR HALAMAN */
+.contact-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* HANYA BAGIAN INI YANG SCROLL */
+.contact-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+/* SCROLLBAR */
+.contact-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.contact-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 77, 79, 0.6);
+  border-radius: 10px;
+}
+
+/* FOOTER */
+.boxed-footer {
+  border-top: 1px solid #eee;
+  padding: 12px 0;
+  background: #fff;
+}
+
+.boxed-footer-inner {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+/* BUTTON PESAN */
+.footer-message-btn {
+  background: none;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* POPUP PESAN */
+.message-popup {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  background: #222;
+  color: #fff;
+  padding: 12px 16px;
+  border-radius: 6px;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.message-popup.show {
+  opacity: 1;
+}
+
+.boxed-footer {
+  border-top: 1px solid #eee;
+  background: #131936;
+  padding: 12px 0;
+}
+
+.boxed-footer-inner {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.footer-message-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.footer-social a {
+  margin-left: 12px;
+  text-decoration: none;
+}
+
+/* popup pesan */
+.message-popup {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  background: #222;
+  color: #cfd8dc;
+  padding: 12px 16px;
+  border-radius: 6px;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.message-popup.show {
+  opacity: 1;
+}
+
+.footer-dark {
+  background: linear-gradient(135deg, #3c4a53, #2f3a40);
+  color: #cfd8dc;
+  padding: 18px 0 10px;
+  font-size: 13px;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+}
+
+/* KIRI */
+.footer-logo {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* TENGAH */
+.footer-nav {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+}
+
+.footer-nav a {
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.footer-nav a:hover {
+  opacity: 1;
+}
+
+/* KANAN */
+.footer-social a {
+  color: #cfd8dc;
+  margin-left: 14px;
+  font-size: 14px;
+}
+
+/* BAWAH */
+.footer-bottom {
+  text-align: center;
+  font-size: 11px;
+  opacity: 0.6;
+  margin-top: 6px;
+}
+
+/* HEADER SECTION */
+.contact-page header {
+  margin-bottom: 56px;
+}
+
+.contact-page header h1 {
+  margin-bottom: 12px;
+}
+
+.contact-page header p {
+  margin: 0;
+}
+
+.info-anim {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.info .icon {
+  font-size: 18px;
+}
+
+/* ===== FOOTER TEXT FORCE WHITE ===== */
+.boxed-footer,
+.boxed-footer * {
+  color: #ffffff !important;
+}
+
+.boxed-footer a {
+  color: #4da3ff !important;
+}
+
+/* =============================== */
+/* SCROLL KHUSUS KARYA & PROJEK */
+/* =============================== */
+
+#karya,
+#karya .page,
+#karya .content,
+.karya-project {
+  overflow: visible !important;
+  height: auto !important;
+  min-height: 100vh;
+}
